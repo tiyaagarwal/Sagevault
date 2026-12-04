@@ -11,7 +11,7 @@ export const endpoints = {
   getDocuments: `${BASE_URL}/document`,
   getDocument: (id) => `${BASE_URL}/document/${id}`,
   deleteDocument: (id) => `${BASE_URL}/document/${id}`,
-  searchDocuments: (q) => `${BASE_URL}/search?q=${encodeURIComponent(q)}`,
+  searchDocuments: (q) => `${BASE_URL}/document?search=${encodeURIComponent(q)}`,
   // Chat endpoints
   createChatSession: `${BASE_URL}/chat/sessions`,
   sendChatMessage: (sessionId) => `${BASE_URL}/chat/sessions/${sessionId}/messages`,
