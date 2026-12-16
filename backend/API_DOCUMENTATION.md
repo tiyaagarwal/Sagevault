@@ -104,7 +104,7 @@ This document provides a detailed overview of the API endpoints exposed by the b
     -   `Authorization`: `Bearer <jwt_token>`
     -   `Content-Type`: `multipart/form-data`
 -   **Request Body (Form Data)**:
-    -   `file`: (File) The document file to upload (PDF, DOCX, or plain text).
+    -   `file`: (File) The document file to upload (PDF, DOCX, plain text, or Markdown).
 -   **Success Response (201 Created)**:
     ```json
     {
